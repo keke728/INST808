@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Design Research Methods</title>
+<meta name="description" content="Design Research Methods for Interactive Systems: a graduate seminar at the University of Maryland, told as a walk across a studio wall of sticky notes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Manrope:wght@400;500;600;700&family=Shantell+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="thread">
+  <a class="brand" href="#start"><img src="assets/umd-seal-painted.webp" alt="" width="34" height="34"><span id="brandText"></span></a>
+  <nav class="string" id="stops" aria-label="Walk the wall">
+    <a href="#start" data-k="0" style="--r:-4deg;--sag:2px">Welcome</a>
+    <a href="#about" data-k="1" style="--r:3deg;--sag:6px">The course</a>
+    <a href="#project" data-k="2" style="--r:-2deg;--sag:9px">What you’ll learn</a>
+    <a href="#frame" data-k="3" style="--r:4deg;--sag:10px;--c:var(--y)" id="nav3"></a>
+    <a href="#study" data-k="4" style="--r:-3deg;--sag:9px;--c:var(--o);--fg:#fff" id="nav4"></a>
+    <a href="#case" data-k="5" style="--r:2deg;--sag:6px;--c:var(--k);--fg:#fff" id="nav5"></a>
+    <a href="#posters" data-k="6" style="--r:-3deg;--sag:2px">Posters</a>
+  </nav>
+</header>
+
+<main>
+<div class="journey" id="journey">
+ <div class="view">
+  <div class="world" id="world">
+
+      <section class="frame f-start" id="start" data-k="0" aria-labelledby="t-start">
+     <div class="desk" id="desk">
+       <div class="pad drag" data-at="pad" data-r="-2" id="pad">
+         <i class="mag" style="--mc:var(--k);top:-6px"></i><div><h1 id="t-start"></h1><p class="sub" id="padSub"></p></div>
+         <div class="meta"><span id="padMeta"></span><a id="padWho"></a></div>
+       </div>
+       <div class="bit note drag" data-at="left" data-r="-7" style="--c:var(--o);--fg:#fff"><i class="tape"></i><span id="bitQ"></span></div>
+       <div class="bit note drag" data-at="right" data-r="6" style="--c:var(--k);--fg:#fff"><i class="tape"></i><span id="bitTime"></span></div>
+       <p class="hint" aria-hidden="true">drag the notes, or scroll <b>↓</b></p>
+     </div>
+   </section>
+
+      <section class="frame f-about" id="about" data-k="1" aria-labelledby="t-about">
+     <div>
+       <span class="tag" style="--r:-3deg"><i class="mag" style="--mc:var(--k)"></i><span id="t-about"></span></span>
+       <p class="lead" id="aboutLead"></p>
+       <p class="sub" id="aboutSub"></p>
+     </div>
+     <div><ol class="chain" id="chain"></ol></div>
+   </section>
+
+      <section class="frame f-project" id="project" data-k="2" aria-labelledby="t-project">
+     <div>
+       <span class="tag" style="--r:2deg;margin-bottom:24px"><i class="mag" style="--mc:var(--k)"></i><span id="semTag"></span></span>
+       <h2 class="mk" id="t-project"></h2>
+       <ol class="learn" id="learn"></ol>
+       <div class="ends" id="ends"></div>
+     </div>
+     <div>
+       <ol class="nb" id="nb"></ol>
+       <p class="nb-cap">flip a note</p>
+     </div>
+   </section>
+
+      <section class="frame f-phase" id="frame" data-k="3" aria-labelledby="t-frame"></section>
+   <section class="frame f-phase" id="study" data-k="4" aria-labelledby="t-study"></section>
+   <section class="frame f-phase" id="case" data-k="5" aria-labelledby="t-case"></section>
+
+      <section class="frame f-board" id="posters" data-k="6" aria-labelledby="t-posters">
+     <div class="board">
+              <div class="smiley" id="smiley" role="button" tabindex="0" aria-label="Smiley magnet. Drag it onto your favorite poster, or press Enter to move it to the next poster and Escape to put it back."><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="29" fill="#e2eaf6"/><circle cx="32" cy="32" r="24.5" fill="#7f9fe0"/><ellipse cx="25" cy="22" rx="9" ry="5" fill="#fff" opacity=".22" transform="rotate(-25 25 22)"/><path d="M25 22v8M39 22v8" stroke="#f7f9ff" stroke-width="3.6" stroke-linecap="round"/><path d="M19 37c4 9 22 9 26 0" fill="none" stroke="#f7f9ff" stroke-width="3.6" stroke-linecap="round"/></svg><span class="smile-dock" id="smileDock" aria-hidden="true">pick your favorite →</span></div>
+       <span class="fav-tag" id="favTag">my favorite</span>
+       <div class="b-head"><h2 class="mk" id="t-posters"></h2><p id="boardMeta"></p></div>
+       <div class="hang" id="hang"></div>
+     </div>
+   </section>
+  </div>
+ </div>
+</div>
+
+<footer class="foot">
+  <div class="who"><a href="https://lived-data.org"><img src="assets/lived-data-collective.png" alt="Lived Data Collective" width="52" height="52"></a><span>Designed by Keke Wu<br>© University of Maryland, College Park</span></div>
+  <div class="foot-r"><span class="note" style="--c:var(--lem)" id="closing"></span><nav class="terms" id="terms" aria-label="Other semesters"></nav></div>
+</footer>
+</main>
+
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Poster">
+  <button class="pv" id="lb-prev" aria-label="Previous poster">←</button>
+  <img class="lb-img" id="lb-img" alt="">
+  <button class="nx" id="lb-next" aria-label="Next poster">→</button>
+  <button class="x" id="lb-x" aria-label="Close">close ✕</button>
+  <div class="lb-cap note" id="lb-cap" style="--c:var(--lem)"></div>
+</div>
+
+<!-- 1. the list of semesters (edit to add a term) -->
+<script src="semesters/semesters.js"></script>
+<!-- 2. the shared design -->
+<script src="assets/site.js"></script>
+<!-- 3. load the chosen semester: ?term=fall-2026, otherwise the current one -->
+<script>
+(function(){
+  var list=window.SEMESTER_LIST||[],want=new URLSearchParams(location.search).get('term');
+  var t=list.find(function(x){return x.id===want})||list.find(function(x){return x.id===window.CURRENT_SEMESTER})||list[0];
+  var sc=document.createElement('script');sc.src='semesters/'+t.id+'/semester.js';
+  sc.onload=function(){var S=window.SEMESTER;S.id=t.id;S.base='semesters/'+t.id+'/';window.buildSite(S)};
+  document.body.appendChild(sc);
+})();
+</script>
+</body>
+</html>
