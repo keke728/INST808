@@ -43,10 +43,10 @@ window.SEMESTER = {
     "tag": "across the semester",
     "heading": "From curiosity to knowledge",
     "learn": [
-      "Turn a curiosity into an investigable question.",
-      "Pick up the methods that fit it.",
-      "Design the inquiry.",
-      "Interpret findings and observations into knowledge."
+      "Turn curiosity into an investigable question.",
+      "Choose methods that fit.",
+      "Design and refine the inquiry.",
+      "Transform observations into knowledge."
     ],
     "outputs": [
       "a poster",
@@ -227,7 +227,7 @@ window.SEMESTER = {
       },
       {
         "title": "Write the number. Keep the coin the same.",
-        "authors": "Cole",
+        "authors": "Cole Inniss",
         "summary": "How accessible visualizations can support autistic adults’ financial self-efficacy and comprehension through budgeting.",
         "image": "posters/cole.jpg",
         "thumbnail": "posters/cole-thumb.jpg"
